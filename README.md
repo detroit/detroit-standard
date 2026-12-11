@@ -1,5 +1,11 @@
 # Detroit Standard Assembly
 
+## Moved into Detroit
+
+This repository's code and history are now in the Detroit repository,
+under [`plugins/detroit-standard`](https://github.com/detroit/detroit/tree/master/plugins/detroit-standard). Its release tags there are named `detroit-standard-VERSION`.
+This repository is archived.
+
 [Website](http://rubyworks.github.com/detroit-standard) /
 [Report Issue](http://github.com/rubyworks/detroit-standard/issues) /
 [Development](http://github.com/rubyworks/detroit-standard)
